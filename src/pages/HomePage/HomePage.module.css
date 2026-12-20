@@ -1,0 +1,63 @@
+.homeScreen {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  min-height: 645px;
+  padding: 45px 0 20px;
+}
+.heroCopy {
+  padding-bottom: 30px;
+}
+.homeScreen h1 {
+  max-width: 560px;
+  font-size: clamp(48px, 6vw, 74px);
+  font-weight: 750;
+  line-height: 0.98;
+}
+.homeScreen h1 span {
+  color: transparent;
+  background: linear-gradient(105deg, #fff 5%, #bfc4ff 43%, #8ce5d9 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.heroCopy > p {
+  max-width: 470px;
+  margin: 24px 0 30px;
+  color: rgba(231, 234, 247, 0.65);
+  font-size: 18px;
+  line-height: 1.55;
+}
+.homeActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.homeActions :global(.ant-btn) {
+  min-height: 46px;
+  padding-inline: 19px;
+}
+@media (max-width: 720px) {
+  .homeScreen {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-top: 56px;
+  }
+  .heroCopy {
+    padding-bottom: 0;
+  }
+  .homeScreen h1 {
+    font-size: clamp(47px, 12vw, 66px);
+  }
+  .heroCopy > p {
+    font-size: 17px;
+  }
+}
+@media (max-width: 420px) {
+  .homeActions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .homeActions :global(.ant-btn) {
+    width: 100%;
+  }
+}

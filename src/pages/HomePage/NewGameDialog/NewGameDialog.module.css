@@ -1,0 +1,10 @@
+.message {
+  margin: 11px 0 22px;
+  color: rgba(225, 229, 246, 0.62);
+  font-size: 14px;
+}
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}

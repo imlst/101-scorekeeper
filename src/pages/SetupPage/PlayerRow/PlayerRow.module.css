@@ -1,0 +1,19 @@
+.setupRow {
+  display: grid;
+  grid-template-columns: 40px 1fr auto auto;
+  gap: 12px;
+  align-items: center;
+}
+.noDelete {
+  composes: setupRow;
+  grid-template-columns: 40px 1fr auto;
+}
+.setupRow :global(.ant-btn-text):not(:global(.ant-btn-danger)) {
+  color: rgba(230, 234, 255, 0.72);
+}
+.setupRow :global(.ant-btn-text):hover:not(:disabled) {
+  color: #fff !important;
+}
+.setupRow :global(.ant-btn-dangerous) {
+  color: #ffaaa7;
+}

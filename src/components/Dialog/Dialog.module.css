@@ -1,0 +1,26 @@
+.backdrop {
+  position: fixed;
+  z-index: 1000;
+  display: grid;
+  inset: 0;
+  padding: 20px;
+  background: rgba(3, 4, 10, 0.55);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  place-items: center;
+}
+.dialog {
+  width: min(100%, 420px);
+  padding: 25px;
+  border-radius: 26px;
+}
+.dialog h2 {
+  margin: 0;
+  color: #fff;
+  font-size: 21px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

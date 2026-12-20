@@ -1,0 +1,47 @@
+.appShell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  isolation: isolate;
+}
+.appShell::before {
+  position: fixed;
+  z-index: -2;
+  inset: 0;
+  content: '';
+  background-image: linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+  background-size: 38px 38px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.7), transparent 78%);
+  pointer-events: none;
+}
+.ambientOne,
+.ambientTwo {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(26px);
+  opacity: 0.8;
+  pointer-events: none;
+}
+.ambientOne {
+  top: 90px;
+  left: -190px;
+  width: 410px;
+  height: 410px;
+  background: rgba(99, 84, 255, 0.18);
+}
+.ambientTwo {
+  top: 410px;
+  right: -160px;
+  width: 420px;
+  height: 420px;
+  background: rgba(41, 204, 186, 0.11);
+}
+.saveNote {
+  margin: 0 auto;
+  padding: 0 20px 24px;
+  color: rgba(205, 210, 232, 0.42);
+  font-size: 12px;
+  text-align: center;
+}

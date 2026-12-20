@@ -1,0 +1,28 @@
+.contentPage {
+  min-height: calc(100vh - 145px);
+  padding-top: 35px;
+  padding-bottom: 72px;
+}
+.gameHeading {
+  display: flex;
+  align-items: center;
+  margin: 29px 0 22px;
+}
+.gameHeading :global(.ant-btn) {
+  border-color: transparent;
+  color: rgba(237, 239, 255, 0.75);
+  background: rgba(255, 255, 255, 0.045);
+  box-shadow: none;
+}
+@media (max-width: 720px) {
+  .contentPage {
+    padding-top: 25px;
+  }
+  .gameHeading {
+    align-items: end;
+  }
+  .gameHeading :global(.ant-btn) {
+    padding-inline: 10px;
+    font-size: 11px;
+  }
+}

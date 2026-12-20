@@ -1,0 +1,15 @@
+.undoScoreButton:global(.ant-btn) {
+  min-height: auto;
+  margin-left: 0;
+  padding: 3px 5px;
+  color: rgba(204, 212, 255, 0.65);
+  background: transparent;
+  box-shadow: none;
+}
+.compact {
+  composes: undoScoreButton;
+}
+.compact:global(.ant-btn) {
+  margin-left: 2px;
+  transform: scale(0.8);
+}

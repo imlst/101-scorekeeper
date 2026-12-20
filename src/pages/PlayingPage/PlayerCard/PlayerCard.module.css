@@ -1,0 +1,54 @@
+.playerCard {
+  min-width: 0;
+  padding: 21px;
+  border-radius: 24px;
+}
+.playerCardHead {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+.playerCardHead > strong {
+  color: #fff;
+  font-size: 14px;
+}
+.scoreValue {
+  margin-top: 19px;
+  color: #fff;
+  font-size: 48px;
+  font-weight: 750;
+  letter-spacing: -0.07em;
+  line-height: 1;
+}
+.scoreValue span {
+  margin-left: 5px;
+  color: rgba(221, 225, 245, 0.48);
+  font-size: 11px;
+  font-weight: 550;
+  letter-spacing: 0;
+}
+.scoreWarning {
+  composes: scoreValue;
+  color: #ffd08a;
+  text-shadow: 0 0 25px rgba(255, 187, 93, 0.16);
+}
+.scoreMeter {
+  height: 5px;
+  margin-top: 9px;
+  overflow: hidden;
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.09);
+}
+.scoreMeter span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #b9bcff, #91e2d6);
+  box-shadow: 0 0 10px rgba(145, 226, 214, 0.38);
+  transition: width 0.25s ease;
+}
+@media (max-width: 720px) {
+  .playerCard {
+    padding: 18px;
+  }
+}

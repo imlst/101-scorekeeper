@@ -1,0 +1,26 @@
+.playerAvatar {
+  display: grid;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 14px;
+  place-items: center;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.27), rgba(160, 168, 255, 0.16));
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.18);
+}
+.pixelAvatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  image-rendering: pixelated;
+}
+button.playerAvatar {
+  padding: 0;
+  cursor: pointer;
+}
+button.playerAvatar:hover {
+  border-color: rgba(218, 223, 255, 0.85);
+}
